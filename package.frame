@@ -1,3 +1,9 @@
 import Executable;
 
-let package: Package = .{ .deploy = .{ .products = ["con"] } };
+let package: Package = .{
+    .deploy = .{ .products = ["con"] },
+    .distribute = .{
+        .products = ["con"],
+        .summary = "Concatenator: joins the files of a project into one text",
+    },
+};
