@@ -6,8 +6,8 @@ import TestFlows
 import Writers
 
 extension ConcatenationFlowSuite {
-    static var conAnyLoweringFlow: TestFlow {
-        TestFlow(
+    static var conAnyLoweringFlow: Test {
+        Test(
             "con-any-lowering",
             tags: [
                 "con",

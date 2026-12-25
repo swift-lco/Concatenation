@@ -6,8 +6,8 @@ import Writers
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conCacheStressFlow: TestFlow {
-        TestFlow(
+    static var conCacheStressFlow: Test {
+        Test(
             "con-cache-stress",
             tags: [
                 "con",

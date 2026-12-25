@@ -4,8 +4,8 @@ import Foundation
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conServiceTransportFlow: TestFlow {
-        TestFlow(
+    static var conServiceTransportFlow: Test {
+        Test(
             "con-service-transport",
             tags: [
                 "corpus",

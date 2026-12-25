@@ -21,8 +21,6 @@ enum ConcatenationFlowMain {
             1
         )
 
-        await TestFlowCLI.run(
-            suite: ConcatenationFlowSuite.self
-        )
+        await TestFlowCLI.run(ConcatenationFlowSuite.suite)
     }
 }

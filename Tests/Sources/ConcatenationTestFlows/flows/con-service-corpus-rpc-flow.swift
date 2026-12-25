@@ -4,8 +4,8 @@ import Foundation
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conServiceCorpusRPCFlow: TestFlow {
-        TestFlow(
+    static var conServiceCorpusRPCFlow: Test {
+        Test(
             "con-service-corpus-rpc",
             tags: [
                 "corpus",

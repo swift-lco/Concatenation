@@ -7,8 +7,8 @@ import Writers
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conAnyNestingFlow: TestFlow {
-        TestFlow(
+    static var conAnyNestingFlow: Test {
+        Test(
             "con-any-nesting",
             tags: [
                 "con",

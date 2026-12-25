@@ -3,8 +3,8 @@ import Foundation
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conCorpusServiceFlow: TestFlow {
-        TestFlow(
+    static var conCorpusServiceFlow: Test {
+        Test(
             "con-corpus-service",
             tags: [
                 "cache",

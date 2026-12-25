@@ -4,8 +4,8 @@ import IO
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conSourceSnapshotFlow: TestFlow {
-        TestFlow(
+    static var conSourceSnapshotFlow: Test {
+        Test(
             "con-source-snapshot",
             tags: [
                 "cache",

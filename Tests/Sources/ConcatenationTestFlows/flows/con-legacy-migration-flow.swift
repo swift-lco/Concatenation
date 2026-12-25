@@ -3,8 +3,8 @@ import ConcatenationLegacy
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conLegacyMigrationFlow: TestFlow {
-        TestFlow(
+    static var conLegacyMigrationFlow: Test {
+        Test(
             "con-legacy-migration",
             tags: [
                 "con",

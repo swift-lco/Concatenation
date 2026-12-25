@@ -1,9 +1,7 @@
 import TestFlows
 
-enum ConcatenationFlowSuite: TestFlowRegistry {
-    static let title = "Concatenation flow tests"
-
-    static let flows: [TestFlow] = [
+enum ConcatenationFlowSuite {
+    static let suite = TestSuite("concatenation", title: "Concatenation flow tests", tests: [
         conLegacyMigrationFlow,
         conAnyNestingFlow,
         conAnyExecutionFlow,
@@ -16,5 +14,5 @@ enum ConcatenationFlowSuite: TestFlowRegistry {
         conCorpusDefinitionFlow,
         conServiceTransportFlow,
         conServiceCorpusRPCFlow,
-    ]
+    ])
 }

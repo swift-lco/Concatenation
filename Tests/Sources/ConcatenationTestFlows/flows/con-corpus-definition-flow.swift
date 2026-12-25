@@ -7,8 +7,8 @@ import Selection
 import TestFlows
 
 extension ConcatenationFlowSuite {
-    static var conCorpusDefinitionFlow: TestFlow {
-        TestFlow(
+    static var conCorpusDefinitionFlow: Test {
+        Test(
             "con-corpus-definition",
             tags: [
                 "corpus",
